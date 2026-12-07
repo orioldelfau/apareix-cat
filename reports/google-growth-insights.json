@@ -1,0 +1,92 @@
+{
+  "generatedAt": "2026-12-07T20:04:48.939Z",
+  "dateRange": {
+    "startDate": "2026-11-06",
+    "endDate": "2026-12-04"
+  },
+  "sources": {
+    "searchConsoleProperty": "https://apareix.cat/",
+    "ga4PropertyId": "532726049",
+    "ga4MeasurementId": "G-Q2CNN7YK1V"
+  },
+  "searchConsole": {
+    "rows": [
+      {
+        "query": "apareix",
+        "page": "https://apareix.cat/",
+        "clicks": 0,
+        "impressions": 47,
+        "ctr": 0,
+        "position": 5.340425531914893
+      },
+      {
+        "query": "apareix",
+        "page": "https://apareix.cat/author/bitrip-infogmail-com/page/3/",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 9.428571428571429
+      },
+      {
+        "query": "apareix",
+        "page": "https://apareix.cat/blog/",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "query": "seo para restaurantes en barcelona",
+        "page": "https://apareix.cat/seo-local-restaurants-barcelona-barris/",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 47
+      }
+    ]
+  },
+  "analytics": {
+    "rows": [
+      {
+        "pagePath": "/",
+        "channel": "Direct",
+        "sessions": 10,
+        "pageViews": 12,
+        "engagementRate": 0.3
+      }
+    ]
+  },
+  "opportunities": [
+    {
+      "query": "apareix",
+      "page": "https://apareix.cat/",
+      "clicks": 0,
+      "impressions": 47,
+      "ctr": 0,
+      "position": 5.3404,
+      "recommendedAction": "Rewrite SEO title and meta description",
+      "score": 102.8191
+    },
+    {
+      "query": "apareix",
+      "page": "https://apareix.cat/author/bitrip-infogmail-com/page/3/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 9.4286,
+      "recommendedAction": "Rewrite SEO title and meta description",
+      "score": 72.6429
+    },
+    {
+      "query": "seo para restaurantes en barcelona",
+      "page": "https://apareix.cat/seo-local-restaurants-barcelona-barris/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 47,
+      "recommendedAction": "Create supporting article or cluster page",
+      "score": 31.5
+    }
+  ],
+  "errors": []
+}
